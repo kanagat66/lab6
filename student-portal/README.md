@@ -14,6 +14,7 @@ Link (a емес)
 * — NotFound
 Навигация толық client-side режимде жұмыс істейді (reload болмайды).
 
+
 ***Lab 6.2 — Dynamic Routes & Query Params
 Қосымша кеңейтілді:
 /courses/:id dynamic route
