@@ -12,6 +12,7 @@ Link (a емес)
 /courses — Courses
 /about — About
 * — NotFound
+
 Навигация толық client-side режимде жұмыс істейді (reload болмайды).
 
 
