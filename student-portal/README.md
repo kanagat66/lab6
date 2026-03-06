@@ -35,5 +35,6 @@ useSearchParams арқылы ?sort=asc|desc сұрыптау
  -Routing дұрыс жұмыс істейді
 
 **Қосу үшін:
+
 npm install
 npm run dev
